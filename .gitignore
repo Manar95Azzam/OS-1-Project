@@ -1,0 +1,7 @@
+out/
+bin/
+*.class
+.idea/
+nbproject/private/
+build/
+dist/
